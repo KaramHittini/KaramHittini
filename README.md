@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td colspan="2">
-      <h3>Glimit &nbsp;<a href="https://glimit.xyz"><sub>glimit.xyz ↗</sub></a></h3>
+      <h3>Glimit &nbsp;<a href="https://glimit.xyz"><sub>glimit.xyz</sub></a></h3>
       <b>Copy here, paste there.</b> A free universal clipboard for Windows, Mac, Linux, Android and iPhone. End-to-end encrypted.
     </td>
   </tr>
