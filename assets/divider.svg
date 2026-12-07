@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="1000" height="40" role="presentation">
-<defs><radialGradient id="spBody" cx=".35" cy=".3" r=".8">
-    <stop offset="0" stop-color="#FF6B6E"/><stop offset=".55" stop-color="#E5383B"/><stop offset="1" stop-color="#9E1B2A"/>
-  </radialGradient></defs>
-<path id="strand" d="M0 6Q500 34 1000 6" fill="none" stroke="#8D97B5" stroke-opacity=".6" stroke-width="1.2"/>
-<circle cx="120" cy="13.7" r="1.8" fill="#4CC9F0" fill-opacity=".55"/><circle cx="270" cy="18.8" r="1.8" fill="#4CC9F0" fill-opacity=".55"/><circle cx="430" cy="21.5" r="1.8" fill="#4CC9F0" fill-opacity=".55"/><circle cx="610" cy="21.1" r="1.8" fill="#4CC9F0" fill-opacity=".55"/><circle cx="780" cy="17.4" r="1.8" fill="#4CC9F0" fill-opacity=".55"/><circle cx="900" cy="12.8" r="1.8" fill="#4CC9F0" fill-opacity=".55"/>
+<defs><radialGradient id="spBody" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#9A9A9A"/><stop offset="1" stop-color="#5A5A5A"/></radialGradient></defs>
+<path d="M0 6Q500 34 1000 6" fill="none" stroke="#8A8A8A" stroke-opacity=".55" stroke-width="1.2"/>
 <g>
-  <g transform="rotate(-90) scale(.42)"><path d="M6 21L18 31L21 45M-6 21L-18 31L-21 45M7 18L22 22L31 33M-7 18L-22 22L-31 33M7 15L23 9L33 14M-7 15L-23 9L-33 14M6 12L19 -3L27 -14M-6 12L-19 -3L-27 -14" fill="none" stroke="#9E1B2A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="11" ry="13" fill="url(#spBody)"/><ellipse cx="0" cy="18" rx="7.5" ry="7" fill="#E5383B"/><path d="M0 -7L4.2 0L0 7L-4.2 0Z" fill="#4CC9F0"/><path d="M-6 -9.5Q0 -12.5 6 -9.5" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/><circle cx="-2.6" cy="21" r="1.4" fill="#fff"/><circle cx="2.6" cy="21" r="1.4" fill="#fff"/></g>
-  <animateMotion dur="18s" repeatCount="indefinite" rotate="auto" path="M0 6Q500 34 1000 6"/>
+  <g transform="rotate(-90) scale(.42)"><path d="M6 21L18 31L21 45M-6 21L-18 31L-21 45M7 18L22 22L31 33M-7 18L-22 22L-31 33M7 15L23 9L33 14M-7 15L-23 9L-33 14M6 12L19 -3L27 -14M-6 12L-19 -3L-27 -14" fill="none" stroke="#7A7A7A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse rx="11" ry="13" fill="url(#spBody)"/><ellipse cy="18" rx="7.5" ry="7" fill="#8A8A8A"/><path d="M0 -7L4.2 0L0 7L-4.2 0Z" fill="#EDEDED"/><circle cx="-2.6" cy="21" r="1.4" fill="#EDEDED"/><circle cx="2.6" cy="21" r="1.4" fill="#EDEDED"/></g>
+  <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" path="M0 6Q500 34 1000 6"/>
 </g>
 </svg>

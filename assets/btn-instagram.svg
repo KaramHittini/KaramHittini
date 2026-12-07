@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 46" width="200" height="46" role="img" aria-label="INSTAGRAM">
-<rect x=".5" y=".5" width="199" height="45" rx="10" fill="#0A0F22" stroke="#1E2747"/>
-<path d="M12 8H8V12M188 8H192V12M12 38H8V34M188 38H192V34" fill="none" stroke="#E5383B" stroke-width="1.4"/>
-<path d="M28 23l5 -5l5 5l-5 5z" fill="#E5383B"/>
-<text x="48" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#F1F3FA" textLength="96.4" lengthAdjust="spacingAndGlyphs">INSTAGRAM</text>
-<path d="M166 28l8 -8M168 20h6v6" fill="none" stroke="#8D97B5" stroke-width="1.6" stroke-linecap="round"/>
+<rect x=".5" y=".5" width="199" height="45" rx="10" fill="#0A0A0A" stroke="#262626"/>
+<g fill="none" stroke="#D4D4D4" stroke-width="1.4" stroke-linecap="round" transform="translate(30 23)"><rect x="-8" y="-8" width="16" height="16" rx="4.5"/><circle r="3.6"/><circle cx="4.4" cy="-4.4" r=".6" fill="#D4D4D4"/></g>
+<text x="52" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#FAFAFA" textLength="94.8" lengthAdjust="spacingAndGlyphs">INSTAGRAM</text>
+<path d="M166 28l8 -8M168 20h6v6" fill="none" stroke="#737373" stroke-width="1.6" stroke-linecap="round"/>
 </svg>
