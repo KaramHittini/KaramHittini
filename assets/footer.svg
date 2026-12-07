@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-label="I build things that stick. Karam &quot;Spider&quot; Hittini.">
+<style>
+  .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+  .blink { animation: blink 1.05s steps(1) infinite; }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  .bob { animation: bob 4.5s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(22px); } }
+  .thr { transform-box: fill-box; transform-origin: 50% 0; animation: thr 4.5s ease-in-out infinite; }
+  @keyframes thr { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(1.2222); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <clipPath id="card"><rect width="1000" height="210" rx="14"/></clipPath>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r=".9" fill="#fff" fill-opacity=".055"/></pattern>
+  <radialGradient id="spBody" cx=".35" cy=".3" r=".85">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#D4D4D4"/><stop offset="1" stop-color="#737373"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1000" height="210" fill="#0A0A0A"/>
+<rect width="1000" height="210" fill="url(#dots)"/>
+<g fill="none" stroke="#fff" stroke-linecap="round">
+  <path d="M0 0L191.37 0M0 0L187.9 50.35M0 0L169.7 97.98M0 0L141.33 141.33M0 0L97.24 168.43M0 0L51.59 192.54M0 0L0 175.57M1000 0L1000 187.19M1000 0L948.26 193.08M1000 0L903.97 166.33M1000 0L859.45 140.55M1000 0L846.01 88.91M1000 0L819.1 48.47M1000 0L818.64 0" stroke-opacity=".22" stroke-width=".9"/>
+  <path d="M16 0Q13.84 1.82 15.45 4.14Q12.9 5.34 13.86 8Q11.07 8.5 11.31 11.31Q8.5 11.07 8 13.86Q5.34 12.9 4.14 15.45Q1.82 13.84 0 16M34 0Q29.41 3.87 32.84 8.8Q27.41 11.35 29.44 17Q23.53 18.06 24.04 24.04Q18.06 23.53 17 29.44Q11.35 27.41 8.8 32.84Q3.87 29.41 0 34M52 0Q44.98 5.92 50.23 13.46Q41.92 17.36 45.03 26Q35.99 27.62 36.77 36.77Q27.62 35.99 26 45.03Q17.36 41.92 13.46 50.23Q5.92 44.98 0 52M70 0Q60.55 7.97 67.61 18.12Q56.42 23.37 60.62 35Q48.45 37.18 49.5 49.5Q37.18 48.45 35 60.62Q23.37 56.42 18.12 67.61Q7.97 60.55 0 70M88 0Q76.12 10.02 85 22.78Q70.93 29.38 76.21 44Q60.91 46.74 62.23 62.23Q46.74 60.91 44 76.21Q29.38 70.93 22.78 85Q10.02 76.12 0 88M106 0Q91.69 12.07 102.39 27.43Q85.44 35.39 91.8 53Q73.37 56.3 74.95 74.95Q56.3 73.37 53 91.8Q35.39 85.44 27.43 102.39Q12.07 91.69 0 106M124 0Q107.26 14.12 119.77 32.09Q99.95 41.4 107.39 62Q85.83 65.86 87.68 87.68Q65.86 85.83 62 107.39Q41.4 99.95 32.09 119.77Q14.12 107.26 0 124M142 0Q122.83 16.17 137.16 36.75Q114.46 47.41 122.98 71Q98.29 75.42 100.41 100.41Q75.42 98.29 71 122.98Q47.41 114.46 36.75 137.16Q16.17 122.83 0 142M160 0Q138.4 18.22 154.55 41.41Q128.97 53.42 138.56 80Q110.75 84.98 113.14 113.14Q84.98 110.75 80 138.56Q53.42 128.97 41.41 154.55Q18.22 138.4 0 160M1000 16Q998.18 13.84 995.86 15.45Q994.66 12.9 992 13.86Q991.5 11.07 988.69 11.31Q988.93 8.5 986.14 8Q987.1 5.34 984.55 4.14Q986.16 1.82 984 0M1000 34Q996.13 29.41 991.2 32.84Q988.65 27.41 983 29.44Q981.94 23.53 975.96 24.04Q976.47 18.06 970.56 17Q972.59 11.35 967.16 8.8Q970.59 3.87 966 0M1000 52Q994.08 44.98 986.54 50.23Q982.64 41.92 974 45.03Q972.38 35.99 963.23 36.77Q964.01 27.62 954.97 26Q958.08 17.36 949.77 13.46Q955.02 5.92 948 0M1000 70Q992.03 60.55 981.88 67.61Q976.63 56.42 965 60.62Q962.82 48.45 950.5 49.5Q951.55 37.18 939.38 35Q943.58 23.37 932.39 18.12Q939.45 7.97 930 0M1000 88Q989.98 76.12 977.22 85Q970.62 70.93 956 76.21Q953.26 60.91 937.77 62.23Q939.09 46.74 923.79 44Q929.07 29.38 915 22.78Q923.88 10.02 912 0M1000 106Q987.93 91.69 972.57 102.39Q964.61 85.44 947 91.8Q943.7 73.37 925.05 74.95Q926.63 56.3 908.2 53Q914.56 35.39 897.61 27.43Q908.31 12.07 894 0M1000 124Q985.88 107.26 967.91 119.77Q958.6 99.95 938 107.39Q934.14 85.83 912.32 87.68Q914.17 65.86 892.61 62Q900.05 41.4 880.23 32.09Q892.74 14.12 876 0M1000 142Q983.83 122.83 963.25 137.16Q952.59 114.46 929 122.98Q924.58 98.29 899.59 100.41Q901.71 75.42 877.02 71Q885.54 47.41 862.84 36.75Q877.17 16.17 858 0M1000 160Q981.78 138.4 958.59 154.55Q946.58 128.97 920 138.56Q915.02 110.75 886.86 113.14Q889.25 84.98 861.44 80Q871.03 53.42 845.45 41.41Q861.6 18.22 840 0" stroke-opacity=".15" stroke-width=".8"/>
+</g>
+<rect class="thr" x="904.4" y="0" width="1.2" height="99" fill="#525252"/>
+<g class="bob"><g transform="translate(905 112)"><path d="M6 21L18 31L21 45M-6 21L-18 31L-21 45M7 18L22 22L31 33M-7 18L-22 22L-31 33M7 15L23 9L33 14M-7 15L-23 9L-33 14M6 12L19 -3L27 -14M-6 12L-19 -3L-27 -14" fill="none" stroke="#D4D4D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><ellipse rx="11" ry="13" fill="url(#spBody)"/><ellipse cy="18" rx="7.5" ry="7" fill="#E5E5E5"/><path d="M0 -7L4.2 0L0 7L-4.2 0Z" fill="#0A0A0A"/><circle cx="-2.6" cy="21" r="1.4" fill="#0A0A0A"/><circle cx="2.6" cy="21" r="1.4" fill="#0A0A0A"/></g></g>
+<text x="500" y="112" class="sans" font-size="38" font-weight="800" fill="#FAFAFA" text-anchor="middle" textLength="540" lengthAdjust="spacing">I build things that stick.</text>
+<rect class="blink" x="778" y="84" width="14" height="30" fill="#D4D4D4"/>
+<text x="500" y="152" class="mono" font-size="13" fill="#737373" text-anchor="middle" letter-spacing="1.5">— Karam "Spider" Hittini</text>
+</g>
+<rect x=".5" y=".5" width="999" height="209" rx="14" fill="none" stroke="#262626"/>
+</svg>

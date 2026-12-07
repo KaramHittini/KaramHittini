@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 46" width="200" height="46" role="img" aria-label="WEBSITE">
+<rect x=".5" y=".5" width="199" height="45" rx="10" fill="#0A0A0A" stroke="#262626"/>
+<g fill="none" stroke="#D4D4D4" stroke-width="1.4" stroke-linecap="round" transform="translate(30 23)"><circle r="8"/><ellipse rx="3.4" ry="8"/><path d="M-8 0H8"/></g>
+<text x="52" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#FAFAFA" textLength="73.2" lengthAdjust="spacingAndGlyphs">WEBSITE</text>
+<path d="M166 28l8 -8M168 20h6v6" fill="none" stroke="#737373" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
